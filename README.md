@@ -1,7 +1,7 @@
 # Vaibhav Rathore
 
 <p>
-  <strong>Ph.D. Scholar, IIT Bombay · Senior AI Data Scientist, Motilal Oswal Financial Services</strong><br/>
+  <strong>Ph.D. Scholar, <a href="https://vimage.iitb.ac.in">VImage Lab</a>, <a href="https://www.iitb.ac.in">IIT Bombay</a> · Senior AI Data Scientist, <a href="https://www.motilaloswal.com">Motilal Oswal Financial Services</a></strong><br/>
   Mumbai, India
 </p>
 
@@ -17,7 +17,7 @@
 
 ## About
 
-I am a Ph.D. scholar at CSRE, **IIT Bombay** and a Senior AI Data Scientist at **Motilal Oswal Financial Services (MOFSL)**. I completed my M.S. by Research in AI and Data Science at **C-MInDS, IIT Bombay** (Award for Excellence in Research, 2026), after studying Mechanical Engineering at **MNNIT Allahabad**.
+I am a Ph.D. scholar at [VImage Lab](https://vimage.iitb.ac.in), [IIT Bombay](https://www.iitb.ac.in) (advised by [Prof. Biplab Banerjee](https://biplab-banerjee.github.io)) and a Senior AI Data Scientist at [Motilal Oswal Financial Services](https://www.motilaloswal.com). I completed my M.S. by Research in AI and Data Science at [C-MInDS](https://www.minds.iitb.ac.in), [IIT Bombay](https://www.iitb.ac.in) (Award for Excellence in Research, 2026), after studying Mechanical Engineering at [MNNIT Allahabad](https://www.mnnit.ac.in).
 
 My research focuses on learning systems that generalize across domains and discover new categories. I also work on multilingual models, multimodal learning, and financial AI.
 
@@ -43,10 +43,16 @@ See all publications and workshops on my [website](https://vaibhavrathore1999.gi
 
 ## Experience & Education
 
-- **Senior AI Data Scientist** · Motilal Oswal Financial Services Ltd. (Nov 2025 – Present)
-- **Ph.D. Scholar** · CSRE, IIT Bombay (2026 – Present)
-- **M.S. by Research (AI & Data Science)** · C-MInDS, IIT Bombay (2023 – 2025)
-- **B.Tech. (Mechanical Engineering)** · MNNIT Allahabad (2018 – 2022)
+- **Senior AI Data Scientist** · [Motilal Oswal Financial Services Ltd.](https://www.motilaloswal.com) (Nov 2025 – Present)
+- **Ph.D. Scholar** · CSRE, [VImage Lab](https://vimage.iitb.ac.in), [IIT Bombay](https://www.iitb.ac.in) (2026 – Present)
+- **M.S. by Research (AI & Data Science)** · [C-MInDS](https://www.minds.iitb.ac.in), [IIT Bombay](https://www.iitb.ac.in) (2023 – 2025)
+- **B.Tech. (Mechanical Engineering)** · [MNNIT Allahabad](https://www.mnnit.ac.in) (2018 – 2022)
+
+---
+
+## Contact
+
+- [vaibhav.rathor.in@gmail.com](mailto:vaibhav.rathor.in@gmail.com) · [vaibhav.rathore@iitb.ac.in](mailto:vaibhav.rathore@iitb.ac.in)
 
 ---
 
