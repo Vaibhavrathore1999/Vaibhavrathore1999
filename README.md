@@ -32,7 +32,7 @@ My research focuses on learning systems that generalize across domains and disco
 ## Selected Publications
 
 - **NOMAD: Federated Generalized Category Discovery Across Unseen Domains** — *ICLR 2027 (Accepted)* · [Paper](https://openreview.net/pdf?id=KVuvTsBcky) · [OpenReview](https://openreview.net/forum?id=KVuvTsBcky)
-- **HElIOS: Hyperbolic Generalized Category Discovery for Remote Sensing** — *WACV 2027 (Accepted)* · [Paper](https://arxiv.org/pdf/2612.00689v1)
+- **HElIOS: Hyperbolic Generalized Category Discovery for Remote Sensing** — *WACV 2027 (Accepted)* · [Paper](https://arxiv.org/pdf/2612.00689v1) · [Code](https://github.com/Vaibhavrathore1999/HELIOS) · [Project](https://vaibhavrathore1999.github.io/HELIOS/)
 - **SuTRA: Structurally-Unified Tokenization with Root Awareness** — *Interspeech 2026 (Accepted)* · [Paper](https://arxiv.org/pdf/2608.18087) · [Code](https://github.com/MO-AI-Research/SUTRA) · [Project](https://mo-vaibhavr-43300.github.io/SuTRA/)
 - **M³ QuestionIng: Multi-modal Multi-span Medical Question Answering** — *ACM Transactions on Computing for Healthcare* · [Paper](https://dl.acm.org/doi/10.1145/3820162) · [Code & Dataset](https://github.com/anisha0325/M3QA)
 - **HiDISC: A Hyperbolic Framework for Domain Generalization with Generalized Category Discovery** — *NeurIPS 2025* · [Paper](https://arxiv.org/pdf/2510.17188) · [Code](https://github.com/dgibn/HIDISC) · [Project](https://vaibhavrathore1999.github.io/HiDISC/)
