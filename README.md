@@ -1,75 +1,67 @@
-# 👋 Hi, I’m **Vaibhav Rathore**
+# Vaibhav Rathore
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&duration=3000&pause=1000&color=1AF7FF&center=true&vCenter=true&width=600&lines=Machine+Learning+Researcher;Computer+Vision+Enthusiast;Deep+Learning+Explorer;Domain+Generalization+%26+Category+Discovery" />
+<p>
+  <strong>Ph.D. Scholar, IIT Bombay · Senior AI Data Scientist, Motilal Oswal Financial Services</strong><br/>
+  Mumbai, India
+</p>
+
+<p>
+  <a href="https://vaibhavrathore1999.github.io"><img src="https://img.shields.io/badge/Website-vaibhavrathore1999.github.io-315f7e?style=flat-square" alt="Website" /></a>
+  <a href="https://scholar.google.com/citations?user=VbXpg7MAAAAJ&hl=en"><img src="https://img.shields.io/badge/Google_Scholar-Profile-4285F4?style=flat-square&logo=google-scholar&logoColor=white" alt="Google Scholar" /></a>
+  <a href="https://orcid.org/0009-0007-0603-4462"><img src="https://img.shields.io/badge/ORCID-0009--0007--0603--4462-A6CE39?style=flat-square&logo=orcid&logoColor=white" alt="ORCID" /></a>
+  <a href="https://www.linkedin.com/in/vaibhav-rathore-ab696b188/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:vaibhav.rathor.in@gmail.com"><img src="https://img.shields.io/badge/Email-vaibhav.rathor.in%40gmail.com-555?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 ---
 
-## 👨‍💻 About Me
+## About
 
-* 👀 **Interests:** Machine Learning, Computer Vision, Domain Generalization, Category Discovery
-* 🌱 **Currently Learning:** Deep Learning for Computer Vision
-* 💞️ **Open to Collaborate On:** ML · CV · Domain Generalization · Category Discovery
-* 📫 **Email:** [vaibhav.rathor.in@gmail.com](mailto:vaibhav.rathor.in@gmail.com) · [vaibhav.rathore@iitb.ac.in](mailto:vaibhav.rathore@iitb.ac.in)
-* 😄 **Pronouns:** He/Him
-* ⚡ **Fun fact:** I can stare at model loss curves longer than I stare at art 🎨
+I am a Ph.D. scholar at CSRE, **IIT Bombay** and a Senior AI Data Scientist at **Motilal Oswal Financial Services (MOFSL)**. I completed my M.S. by Research in AI and Data Science at **C-MInDS, IIT Bombay** (Award for Excellence in Research, 2026), after studying Mechanical Engineering at **MNNIT Allahabad**.
+
+My research focuses on learning systems that generalize across domains and discover new categories. I also work on multilingual models, multimodal learning, and financial AI.
 
 ---
 
-## 🚀 Tech Stack & Tools
+## Research Interests
 
-### **Programming & Databases**
-
-🔹 Python · C++ · MySQL · Git
-
-### **Deep Learning Frameworks**
-
-🔹 PyTorch · TensorFlow
+`Domain Generalization` · `Generalized Category Discovery` · `Fine-Grained Recognition` · `Open-World Learning` · `Representation Learning` · `Indic NLP` · `Multimodal Learning` · `Financial Time Series`
 
 ---
 
-## 📊 GitHub Analytics
+## Selected Publications
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Vaibhavrathore1999&theme=transparent&hide_border=true" />
-</p>
+- **HElIOS: Hyperbolic Generalized Category Discovery for Remote Sensing** — *WACV 2027 (Accepted)* · [Paper](https://arxiv.org/pdf/2612.00689v1)
+- **SuTRA: Structurally-Unified Tokenization with Root Awareness** — *Interspeech 2026 (Accepted)* · [Paper](https://arxiv.org/pdf/2608.18087) · [Code](https://github.com/MO-AI-Research/SUTRA) · [Project](https://mo-vaibhavr-43300.github.io/SuTRA/)
+- **M³ QuestionIng: Multi-modal Multi-span Medical Question Answering** — *ACM Transactions on Computing for Healthcare* · [Paper](https://dl.acm.org/doi/10.1145/3820162) · [Code & Dataset](https://github.com/anisha0325/M3QA)
+- **HiDISC: A Hyperbolic Framework for Domain Generalization with Generalized Category Discovery** — *NeurIPS 2025* · [Paper](https://arxiv.org/pdf/2510.17188) · [Code](https://github.com/dgibn/HIDISC) · [Project](https://vaibhavrathore1999.github.io/HiDISC/)
+- **When Domain Generalization Meets Generalized Category Discovery: An Adaptive Task-Arithmetic Driven Approach** — *CVPR 2025* · [Paper](https://openaccess.thecvf.com/content/CVPR2025/papers/Rathore_When_Domain_Generalization_meets_Generalized_Category_Discovery_An_Adaptive_Task-Arithmetic_CVPR_2025_paper.pdf) · [Code](https://github.com/Shubh-Nil/D-GCD) · [Project](https://shubh-nil.github.io/DG-GCD/)
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Vaibhavrathore1999&show_icons=true&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vaibhavrathore1999&layout=compact&hide_border=true" />
-</p>
+See all publications and workshops on my [website](https://vaibhavrathore1999.github.io/#publications) and [Google Scholar](https://scholar.google.com/citations?user=VbXpg7MAAAAJ&hl=en).
 
 ---
 
-## 🏆 Achievements & Badges
+## Experience & Education
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Vaibhavrathore1999&theme=flat&row=1&margin-w=20&no-bg=true" />
-</p>
+- **Senior AI Data Scientist** · Motilal Oswal Financial Services Ltd. (Nov 2025 – Present)
+- **Ph.D. Scholar** · CSRE, IIT Bombay (2026 – Present)
+- **M.S. by Research (AI & Data Science)** · C-MInDS, IIT Bombay (2023 – 2025)
+- **B.Tech. (Mechanical Engineering)** · MNNIT Allahabad (2018 – 2022)
 
 ---
 
-## 🌐 Connect With Me
+## GitHub Stats
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Vaibhavrathore1999&theme=transparent&hide_border=true" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Vaibhavrathore1999&show_icons=true&hide_border=true" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vaibhavrathore1999&layout=compact&hide_border=true" alt="Top Languages" />
+</p>
 
 <p align="left">
-  <a href="[https://www.linkedin.com/in/vaibhav-rathore](https://www.linkedin.com/in/vaibhav-rathore-ab696b188/)" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
-  </a>
+  <img src="https://komarev.com/ghpvc/?username=Vaibhavrathore1999&style=flat-square&color=315f7e" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/Vaibhavrathore1999?style=flat-square&color=315f7e" alt="GitHub followers" />
 </p>
-
----
-
-## ❤ Views & Followers
-
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=Vaibhavrathore1999&style=for-the-badge" />
-  <img src="https://img.shields.io/github/followers/Vaibhavrathore1999?style=for-the-badge" />
-</p>
-
----
-
-<p align="center"><b>✨ This README appears on your GitHub profile ✨</b></p>
